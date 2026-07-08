@@ -1,0 +1,6 @@
+{
+  "name": "Protocolo Definição 90 Dias",
+  "description": "O método prático para perder gordura, ganhar definição muscular e transformar seu corpo em apenas 90 dias por Bruno Gagliardi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
