@@ -7,7 +7,7 @@ interface WhatYouGetSectionProps {
 
 export default function WhatYouGetSection({ onBuyClick }: WhatYouGetSectionProps) {
   const elements = [
-    "✓ Ebook PDF de 15 Páginas de Alta Definição",
+    "✓ Ebook PDF em Alta Definição",
     "✓ Planilha de Treinos ABCD de Alta Intensidade",
     "✓ Nutrição Sem Neura (O Cardápio Prático)",
     "✓ A Tabela de Substituições Inteligentes",
