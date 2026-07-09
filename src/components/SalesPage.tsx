@@ -64,10 +64,7 @@ export default function SalesPage({ onBuyClick, productPrice }: SalesPageProps) 
         {/* BELOW HERO QUICK STRIP */}
         <div className="bg-[#ff0000] py-6 shadow-[0_0_20px_rgba(255,0,0,0.25)] border-y border-red-500/20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div>
-              <p className="text-lg sm:text-xl font-black text-white font-display tracking-tight">+15 CAPÍTULOS</p>
-              <p className="text-[10px] text-red-100 font-mono uppercase tracking-wider font-semibold">Guia Teórico e Prático</p>
-            </div>
+        
             <div>
               <p className="text-lg sm:text-xl font-black text-white font-display tracking-tight">PLANO ALIMENTAR</p>
               <p className="text-[10px] text-red-100 font-mono uppercase tracking-wider font-semibold">Bloco de Dietas Prontos</p>
