@@ -11,7 +11,7 @@ export default function ProblemSection() {
     {
       Icon: ClipboardList,
       title: "Falta de planejamento",
-      desc: "Sem um plan alimentar organizado, fica difícil manter consistência. Você come o que é mais fácil no momento e perde o controle da alimentação."
+      desc: "Sem um plano alimentar organizado, fica difícil manter consistência. Você come o que é mais fácil no momento e perde o controle da alimentação."
     },
     {
       Icon: Dumbbell,
