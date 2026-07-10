@@ -31,7 +31,7 @@ export default function ProblemSection() {
         <span className="text-xs font-mono text-[#ff0000] uppercase tracking-widest font-black">O PROBLEMA</span>
         <h2 className="font-display font-black text-3xl sm:text-5xl text-white tracking-tight uppercase leading-[1.1] text-center">
           Você tenta emagrecer.<br />
-          But não consegue <span className="text-[#ff0000] text-glow-red">transformar seu corpo?</span>
+          Mas não consegue <span className="text-[#ff0000] text-glow-red">transformar seu corpo?</span>
         </h2>
         <div className="w-16 h-1 bg-[#ff0000] mx-auto mt-4 rounded-full shadow-[0_0_10px_rgba(255,0,0,0.5)]" />
       </div>
